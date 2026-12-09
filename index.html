@@ -49,7 +49,7 @@ body{font-family:Gelica,Arial,sans-serif;color:var(--ink2);font-size:14px}
 a{color:inherit;text-decoration:none}
 .dash-r{background:linear-gradient(var(--dash) 0 3px,transparent 0 5px) right/1px 5px repeat-y}
 .dash-b{background:linear-gradient(90deg,var(--dash) 0 3px,transparent 0 5px) bottom/5px 1px repeat-x}
-.wrap{display:grid;grid-template-columns:357px minmax(0,1fr)}main{min-width:0}
+.wrap{display:grid;grid-template-columns:357px minmax(0,1fr)}.wrap>.nav{grid-column:1;grid-row:1}.wrap>main{grid-column:2;grid-row:1}main{min-width:0}
 /* sidebar */
 .nav{position:sticky;top:0;height:100vh;padding:20px;display:flex;flex-direction:column;justify-content:space-between}
 .logo{display:flex;align-items:center;gap:6px;font-size:22px;letter-spacing:-.6px;color:var(--ink)}
@@ -203,6 +203,7 @@ h3{font-size:40px;line-height:44px;letter-spacing:-1.2px;font-weight:400;color:v
 .g em{display:inline-block;margin-top:6px;font:600 10px/1 Arial,sans-serif;letter-spacing:.6px;font-style:normal;color:var(--acc2);background:rgba(155,92,255,.1);border-radius:20px;padding:4px 8px}
 .ghead{display:flex;justify-content:space-between;align-items:center;margin-top:44px}.ghead a{display:inline-flex;align-items:center;gap:4px;font-size:var(--fs-sm);color:var(--acc2)}
 .g small{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+@media(max-width:900px){.wrap>.nav{grid-row:1;grid-column:1}.wrap>main{grid-row:2;grid-column:1}}
 </style></head><body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
@@ -215,15 +216,6 @@ h3{font-size:40px;line-height:44px;letter-spacing:-1.2px;font-weight:400;color:v
 <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></g></symbol>
 </defs></svg>
 <div class="wrap">
-<aside class="nav dash-r">
-  <div>
-    <a class="logo" href="/"><img src="astra-logo-cut.png" alt="" style="width:28px;height:auto">Astra</a>
-    <h2>Viral tech launches and podcasts</h2>
-    <p>For founders and their companies. Shot in 4K.</p>
-    <div class="btns"><a class="b1" href="#work">Our work</a><a class="b2" href="#call">Book a call</a></div>
-  </div>
-  <div class="foot">© 2026 Astra Media</div>
-</aside>
 <main>
   <section class="sec" style="padding-top:62px">
     <span class="tag">Loved by Silicon Valley startups</span><span class="ycb"><img src="logos/ycombinator_logo.svg" alt="Y Combinator logo">Launches for YC startups</span>
@@ -268,7 +260,7 @@ h3{font-size:40px;line-height:44px;letter-spacing:-1.2px;font-weight:400;color:v
   <section class="sec">
     <span class="tag" id="podcasts">Podcasts</span>
     <h3>Podcasts</h3>
-    <div class="feat"><div><span class="k">Podcast</span><h4>TruthWorks</h4><div class="host"><img src="people/hq/jessica-neal.jpg" alt="Jessica Neal"><span>Host · Former Netflix CHRO</span></div><p class="recent">Unicorn founders, public-company CEOs and bestselling authors, every week.</p></div><div class="media rvm"><video src="clips/tr-truthworks.mp4" poster="clips/tr-truthworks.jpg" autoplay muted loop playsinline></video></div></div>
+    <div class="feat"><div><span class="k">Podcast</span><h4>TruthWorks</h4><div class="host"><img src="people/hq/jessica-neal.jpg" alt="Jessica Neal"><span>Host · Former Chief Talent Officer, Netflix</span></div><p class="recent">Unicorn founders, public-company CEOs and bestselling authors, every week.</p></div><div class="media rvm"><video src="clips/tr-truthworks.mp4" poster="clips/tr-truthworks.jpg" autoplay muted loop playsinline></video></div></div>
     <div class="feat"><div><span class="k">Podcast</span><h4>Inspiring Women</h4><div class="host"><img src="people/hq/laurie-mcgraw.jpg" alt="Laurie McGraw"><span>Host · EVP, Transcarent</span></div></div><div class="media rvm"><video src="clips/iw-townhall.mp4" poster="clips/iw-townhall.jpg" autoplay muted loop playsinline></video></div></div>
     <div class="work three"><div class="w"><div class="wh"><b>Kate Walsh</b><small>Inspiring Women · Trailer</small></div><div class="thumb"><video src="clips/tr-kate.mp4" poster="clips/tr-kate.jpg" autoplay muted loop playsinline></video><i class="play"><svg><use href="#i-play"/></svg></i></div></div><div class="w"><div class="wh"><b>Dr. Joanne Liu</b><small>Inspiring Women · Trailer</small></div><div class="thumb"><video src="clips/tr-joanne.mp4" poster="clips/tr-joanne.jpg" autoplay muted loop playsinline></video><i class="play"><svg><use href="#i-play"/></svg></i></div></div><div class="w"><div class="wh"><b>Bryony Winn</b><small>Inspiring Women · Trailer</small></div><div class="thumb"><video src="clips/tr-bryony.mp4" poster="clips/tr-bryony.jpg" autoplay muted loop playsinline></video><i class="play"><svg><use href="#i-play"/></svg></i></div></div></div>
   </section>
@@ -331,6 +323,15 @@ h3{font-size:40px;line-height:44px;letter-spacing:-1.2px;font-weight:400;color:v
     <div class="word" style="position:relative"><img src="astra-logo-cut.png" alt="">Astra</div>
   </section>
 </main>
+<aside class="nav dash-r">
+  <div>
+    <a class="logo" href="/"><img src="astra-logo-cut.png" alt="" style="width:28px;height:auto">Astra</a>
+    <h2>Viral tech launches and podcasts</h2>
+    <p>For founders and their companies. Shot in 4K.</p>
+    <div class="btns"><a class="b1" href="#work">Our work</a><a class="b2" href="#call">Book a call</a></div>
+  </div>
+  <div class="foot">© 2026 Astra (Astras Media)</div>
+</aside>
 </div>
 <div class="vmodal" id="vm"><button aria-label="Close"><svg><use href="#i-x"/></svg></button><video controls playsinline preload="none"></video></div>
 <script>
