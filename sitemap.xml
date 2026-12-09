@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://astrasmedia.com/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://astrasmedia.com/clips/solid-film.jpg</video:thumbnail_loc>
+      <video:title>Solid launch film</video:title>
+      <video:description>Launch film for Solid (solid.tech), made by Astra.</video:description>
+      <video:content_loc>https://astrasmedia.com/clips/solid-film.mp4</video:content_loc>
+      <video:duration>108</video:duration>
+    </video:video>
+  </url>
+  <url><loc>https://astrasmedia.com/llms.txt</loc><lastmod>2026-12-09</lastmod></url>
+</urlset>
