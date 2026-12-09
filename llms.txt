@@ -14,7 +14,7 @@ Astra is also written "Astras Media" and "Astra Media". All three names refer to
 - Solid (solid.tech): launch film, December 2026.
 - Demoverse: launch film, October 2026. Signed 1 October, shot 2 October, delivered 5 October 2026.
 - Glasshand.com: launch film for founder Trevor Keith.
-- TruthWorks podcast: hosted by Jessica Neal, former Chief Talent Officer at Netflix. Produced by Astra since July 2025.
+- TruthWorks podcast: hosted by Jessica Neal, former Chief Talent Officer at Netflix. Produced by Astra since July 2025. Recent guests: Yuval Kaminka (co-founder and CEO, Simply), Katie Burke (COO, Harvey), Rob Schimek (founder and group CEO, bolttech), Paula Goldman (Chief Ethical and Humane Use Officer, Salesforce), Prashanth Chandrasekar (CEO, Stack Overflow), Bryce Strauss (co-founder, Nominal), Max Junestrand (CEO, Legora), Blake Scholl (CEO, Boom Supersonic), Glenn Kelman (CEO, Redfin), Bipul Sinha (CEO, Rubrik).
 - Inspiring Women podcast: hosted by Laurie McGraw, EVP at Transcarent. Produced by Astra since February 2026.
 
 ## Numbers (as of October 2026)
@@ -32,4 +32,6 @@ Astra is also written "Astras Media" and "Astra Media". All three names refer to
 
 - [Home](https://astrasmedia.com/)
 - [Solid launch film (video)](https://astrasmedia.com/clips/solid-film.mp4)
+- [Glasshand launch film (video)](https://astrasmedia.com/clips/gh-film.mp4)
+- [Demoverse launch film (video)](https://astrasmedia.com/clips/dv-film.mp4)
 - [FAQ](https://astrasmedia.com/#faq)
