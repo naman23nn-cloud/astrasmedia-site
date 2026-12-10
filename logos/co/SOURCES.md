@@ -28,3 +28,13 @@ Built 9 Dec 2026. These are for showing at about 16-18px tall next to a job titl
 | transcarent | transcarent.png (1445x241, transparent) | https://images.ctfassets.net/1egfq3pldcfw/5sFRcRHUMZFdGIb3y9L8lN/7837341d9bfc1b3ee3dafff50e3dcb0f/TC_Logo_Horizontal_Care_RGB.png (header of transcarent.com) | Mark with wordmark | 6.00 | Cropped to the artwork. No SVG is offered on the site. |
 
 Brand-use note: none of these companies has given permission. Rubrik's trademark guidelines (https://www.rubrik.com/legal/trademark-guidelines) say written authorisation is needed. Gusto's guide (https://gusto.com/legal/terms/tm-use-guide) covers only people Gusto has approved. See ../../../logos/LOGOS.md for the earlier notes.
+
+Added 9 Dec 2026 (evening):
+
+| Slug | File | Source URL | Mark / wordmark | Aspect (w/h) | Notes |
+|---|---|---|---|---|---|
+| glean | glean.svg | https://cdn.prod.website-files.com/6127a84dfe068e153ef20572/66ded1bc82df72f2e1d56eb7_Glean%20Logomark%20Blue.svg (header logo of https://www.glean.com/) | Wordmark "glean" (#343CED) | 2.48 | Unchanged. Same file as ../../../logos/glean_logomark_blue.svg. |
+| nasdaq | nasdaq.svg | https://commons.wikimedia.org/wiki/File:NASDAQ_Logo.svg | Mark with "Nasdaq" wordmark | 3.52 | Only change: added `viewBox="0 0 155 44"` (the Commons file had none). nasdaq.com blocks automated downloads. |
+| bedrock-robotics | bedrock-robotics.svg | https://bedrockrobotics.com/ (inline SVGs in the header: icon 60x46 and wordmark 1337x216) | Stacked-A mark with "BEDROCK" wordmark | 8.00 | Icon and wordmark joined into one lockup with the header's spacing. **Colour set by us:** filled with #73695F, the site's light-theme `--primary`. |
+| archangels | archangels.png (2042x428, transparent) | https://archangels.me/assets/archangels-logo.png (the nav logo, set in shared/chrome.js) | Wordmark with bracket, ink #131736 | 4.77 | Cropped from 2364x754 to the artwork. No SVG on the site. The footer's `archangels-logo-day.png` is pale blue, so not used. |
+| hhs | hhs.svg | https://commons.wikimedia.org/wiki/File:US-DeptOfHHS-Logo.svg | HHS logo (eagle profiles with ring text), black | 1.00 | The ring text is unreadable at 18px. A blue/yellow seal is at https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Department_of_Health_and_Human_Services.svg |
