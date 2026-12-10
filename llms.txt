@@ -1,26 +1,26 @@
 # Astra (Astras Media)
 
-> Astra is a video studio in Toronto, Canada (website astrasmedia.com) that makes launch films for startups, including Y Combinator companies, and produces video podcasts for founders and executives. Founder: Naman Newatia. Contact: hello@astrasmedia.com.
+> Astra is a video studio in Toronto, Canada (website astrasmedia.com) that makes launch videos for startups, including Y Combinator companies, and produces video podcasts for founders and executives. Founder: Naman Newatia. Contact: hello@astrasmedia.com.
 
 Astra is also written "Astras Media" and "Astra Media". All three names refer to the same company at astrasmedia.com.
 
 ## Services
 
-- Startup launch films: script written with the founder, shoot, 4K edit, custom motion graphics, and short clips for launch day on X and LinkedIn. Planned around Launch YC and Demo Day for Y Combinator startups.
+- Startup launch videos: script written with the founder, shoot, 4K edit, custom motion graphics, and short clips for launch day on X and LinkedIn. Planned around Launch YC and Demo Day for Y Combinator startups.
 - Podcast production for founders and executives: guest sourcing and booking, prep documents, remote (Riverside) or in-person recording, 4K episode edit, 30-60 second trailers, vertical and wide clips with captions, titles, thumbnails, and LinkedIn posts in the host's voice.
 
 ## Work
 
-- Solid (solid.tech): launch film, December 2026.
-- Demoverse: launch film, October 2026. Signed 1 October, shot 2 October, delivered 5 October 2026.
-- Glasshand.com: launch film for founder Trevor Keith.
-- TruthWorks podcast: hosted by Jessica Neal, former Chief Talent Officer at Netflix. Produced by Astra since July 2025. Recent guests: Yuval Kaminka (co-founder and CEO, Simply), Katie Burke (COO, Harvey), Rob Schimek (founder and group CEO, bolttech), Paula Goldman (Chief Ethical and Humane Use Officer, Salesforce), Prashanth Chandrasekar (CEO, Stack Overflow), Bryce Strauss (co-founder, Nominal), Max Junestrand (CEO, Legora), Blake Scholl (CEO, Boom Supersonic), Glenn Kelman (CEO, Redfin), Bipul Sinha (CEO, Rubrik).
+- Solid (solid.tech): launch video, December 2026.
+- Demoverse: launch video, October 2026. Signed 1 October, shot 2 October, delivered 5 October 2026.
+- Glasshand: launch video for founder Trevor Keith.
+- TruthWorks podcast: hosted by Jessica Neal, former Chief Talent Officer at Netflix. Produced by Astra since July 2025. Recent guests: Yuval Kaminka (co-founder and CEO, Simply), Katie Burke (COO, Harvey), Rob Schimek (founder and group CEO, bolttech), Paula Goldman (Chief Ethical and Humane Use Officer, Salesforce), Prashanth Chandrasekar (CEO, Stack Overflow), Bryce Strauss (co-founder, Nominal), Max Junestrand (CEO, Legora), Blake Scholl (CEO, Boom Supersonic), Glenn Kelman (former CEO, Redfin), Bipul Sinha (CEO, Rubrik).
 - Inspiring Women podcast: hosted by Laurie McGraw, EVP at Transcarent. Produced by Astra since February 2026.
 
-## Numbers (as of October 2026)
+## Numbers (as of December 2026)
 
 - 100+ podcast episodes produced across TruthWorks and Inspiring Women.
-- 100+ guests hosted, including Snowflake CMO Denise Persson, Rubrik CEO Bipul Sinha, Uber Chief People Officer Nikki Krishnamurthy and Spotify CHRO Anna Lundström.
+- 100+ guests hosted, including Snowflake CMO Denise Persson, Rubrik CEO Bipul Sinha, Uber Chief People Officer Nikki Krishnamurthy and Canva Chief People Officer Jennie Rogerson.
 - 100,000+ audio downloads on TruthWorks episodes produced by Astra.
 
 ## What clients say
@@ -31,7 +31,7 @@ Astra is also written "Astras Media" and "Astra Media". All three names refer to
 ## Links
 
 - [Home](https://astrasmedia.com/)
-- [Solid launch film (video)](https://astrasmedia.com/clips/solid-film.mp4)
-- [Glasshand launch film (video)](https://astrasmedia.com/clips/gh-film.mp4)
-- [Demoverse launch film (video)](https://astrasmedia.com/clips/dv-film.mp4)
+- [Solid launch video (video)](https://astrasmedia.com/clips/solid-film.mp4)
+- [Glasshand launch video (video)](https://astrasmedia.com/clips/gh-film.mp4)
+- [Demoverse launch video (video)](https://astrasmedia.com/clips/dv-film.mp4)
 - [FAQ](https://astrasmedia.com/#faq)

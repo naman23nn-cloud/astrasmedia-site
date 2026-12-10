@@ -5,22 +5,24 @@
     <lastmod>2026-12-09</lastmod>
     <video:video>
       <video:thumbnail_loc>https://astrasmedia.com/clips/solid-film.jpg</video:thumbnail_loc>
-      <video:title>Solid launch film</video:title>
-      <video:description>Launch film for Solid (solid.tech), made by Astra.</video:description>
+      <video:title>Solid launch video</video:title>
+      <video:description>Launch video for Solid (solid.tech), made by Astra.</video:description>
       <video:content_loc>https://astrasmedia.com/clips/solid-film.mp4</video:content_loc>
       <video:duration>108</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://astrasmedia.com/clips/gh-film.jpg</video:thumbnail_loc>
-      <video:title>Glasshand launch film</video:title>
-      <video:description>Launch film for Glasshand.com, founder Trevor Keith, made by Astra.</video:description>
+      <video:title>Glasshand launch video</video:title>
+      <video:description>Launch video for Glasshand, founder Trevor Keith, made by Astra.</video:description>
       <video:content_loc>https://astrasmedia.com/clips/gh-film.mp4</video:content_loc>
+      <video:duration>104</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://astrasmedia.com/clips/dv-film.jpg</video:thumbnail_loc>
-      <video:title>Demoverse launch film</video:title>
-      <video:description>Launch film for Demoverse, founder Akshay Mehta, made by Astra.</video:description>
+      <video:title>Demoverse launch video</video:title>
+      <video:description>Launch video for Demoverse, founder Akshay Mehta, made by Astra.</video:description>
       <video:content_loc>https://astrasmedia.com/clips/dv-film.mp4</video:content_loc>
+      <video:duration>64</video:duration>
     </video:video>
   </url>
   <url><loc>https://astrasmedia.com/llms.txt</loc><lastmod>2026-12-09</lastmod></url>
